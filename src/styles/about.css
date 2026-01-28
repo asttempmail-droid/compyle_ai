@@ -1,0 +1,94 @@
+/* About Section Styles */
+
+.about-section {
+  background-color: var(--color-bg-secondary);
+  padding: var(--spacing-xxl) 0;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 60% 40%;
+  gap: var(--spacing-xl);
+  align-items: center;
+}
+
+/* About Text */
+.about-text {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all var(--transition-slow);
+}
+
+.about-text.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.about-text h2 {
+  margin-bottom: var(--spacing-md);
+}
+
+.about-text p {
+  margin-bottom: var(--spacing-md);
+  font-size: var(--font-size-body-large);
+  color: var(--color-text-secondary);
+}
+
+.about-text p:last-child {
+  margin-bottom: 0;
+}
+
+/* About Visual */
+.about-visual {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all var(--transition-slow) 0.1s;
+}
+
+.about-visual.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.about-image-placeholder {
+  width: 100%;
+  aspect-ratio: 1;
+  background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-accent-secondary) 100%);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: var(--font-size-small);
+}
+
+.about-image-placeholder::after {
+  content: 'Profile Photo';
+  opacity: 0.5;
+}
+
+/* Tablet Layout */
+@media (max-width: 1023px) {
+  .about-grid {
+    grid-template-columns: 55% 45%;
+    gap: var(--spacing-lg);
+  }
+}
+
+/* Mobile Layout */
+@media (max-width: 767px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+
+  .about-visual {
+    order: -1;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .about-text p {
+    font-size: var(--font-size-body);
+  }
+}

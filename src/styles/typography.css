@@ -1,0 +1,81 @@
+/* Typography Styles */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-family);
+  line-height: var(--line-height-heading);
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-bold);
+}
+
+h1 {
+  font-size: var(--font-size-h1);
+  font-weight: var(--font-weight-bold);
+}
+
+h2 {
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-bold);
+}
+
+h3 {
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-semibold);
+}
+
+h4 {
+  font-size: var(--font-size-h4);
+  font-weight: var(--font-weight-semibold);
+}
+
+p {
+  margin-bottom: var(--spacing-sm);
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-body);
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+/* Large Text Variant */
+.text-large {
+  font-size: var(--font-size-body-large);
+}
+
+/* Small Text Variant */
+.text-small {
+  font-size: var(--font-size-small);
+}
+
+/* Primary Text Color */
+.text-primary {
+  color: var(--color-text-primary);
+}
+
+/* Secondary Text Color */
+.text-secondary {
+  color: var(--color-text-secondary);
+}
+
+/* Accent Text Color */
+.text-accent {
+  color: var(--color-accent);
+}
+
+/* Font Weight Utilities */
+.font-light {
+  font-weight: var(--font-weight-light);
+}
+
+.font-regular {
+  font-weight: var(--font-weight-regular);
+}
+
+.font-semibold {
+  font-weight: var(--font-weight-semibold);
+}
+
+.font-bold {
+  font-weight: var(--font-weight-bold);
+}

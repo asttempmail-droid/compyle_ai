@@ -1,0 +1,87 @@
+/* CSS Custom Properties - Design System */
+
+:root {
+  /* Color Palette - Warm Minimal */
+  --color-bg-primary: #FAF8F5;
+  --color-bg-secondary: #FFFFFF;
+  --color-text-primary: #2D2D2D;
+  --color-text-secondary: #6B6B6B;
+  --color-accent: #B8956A;
+  --color-accent-secondary: #8B7355;
+  --color-accent-hover: #A07D56;
+  --color-border: #E8E3DC;
+  --color-tag-bg: #F0EDE7;
+
+  /* Typography */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Font Sizes */
+  --font-size-h1: 64px;
+  --font-size-h2: 48px;
+  --font-size-h3: 32px;
+  --font-size-h4: 24px;
+  --font-size-body: 16px;
+  --font-size-body-large: 18px;
+  --font-size-small: 14px;
+  --font-size-tiny: 12px;
+
+  /* Line Heights */
+  --line-height-heading: 1.2;
+  --line-height-body: 1.6;
+
+  /* Spacing */
+  --spacing-xs: 8px;
+  --spacing-sm: 16px;
+  --spacing-md: 24px;
+  --spacing-lg: 40px;
+  --spacing-xl: 80px;
+  --spacing-xxl: 120px;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 20px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.12);
+
+  /* Transitions */
+  --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Container */
+  --container-max-width: 1400px;
+  --container-padding: 40px;
+
+  /* Navigation */
+  --nav-height: 80px;
+
+  /* Z-Index Scale */
+  --z-canvas: 1;
+  --z-content: 10;
+  --z-nav: 100;
+  --z-indicator: 100;
+  --z-mobile-menu: 200;
+}
+
+/* Mobile Overrides */
+@media (max-width: 767px) {
+  :root {
+    --font-size-h1: 40px;
+    --font-size-h2: 32px;
+    --font-size-h3: 24px;
+    --font-size-h4: 20px;
+    --container-padding: 20px;
+    --spacing-xl: 40px;
+    --spacing-xxl: 80px;
+    --nav-height: 60px;
+  }
+}
